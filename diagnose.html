@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التشخيص الذكي | نَبْت</title>
+<meta name="description" content="مساعد تشخيص حالة النبات المنزلي من وصف بسيط، يعمل داخل المتصفح.">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّي إلى المحتوى</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("nabt-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="شعار نبت" width="44" height="44">
+      <span class="brand-text"><strong>نَبْت</strong><small>مقرر التصميم الرقمي 251</small></span>
+    </a>
+    <span class="header-tvtc" title="الكلية التقنية — المؤسسة العامة للتدريب التقني والمهني">
+      <img src="assets/img/tvtc-logo.svg" alt="شعار المؤسسة العامة للتدريب التقني والمهني" width="123" height="30">
+    </span>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span><span class="sr-only">فتح القائمة</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="guide.html">دليل النباتات</a></li>
+        <li><a href="diagnose.html" aria-current="page">التشخيص الذكي</a></li>
+        <li><a href="schedule.html">تقويم الري</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="about.html">عن المشروع</a></li>
+      </ul>
+    </nav>
+    <button class="theme-btn" id="theme" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">☾</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding-block:clamp(34px,5vw,60px)">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span>›</span><span>التشخيص الذكي</span></nav>
+      <span class="eyebrow">التشخيص الذكي</span>
+      <h1>صفي ما ترينه على نبتتك</h1>
+      <p class="lead">اكتبي وصفاً بكلماتك: لون الورقة، موضع التغيّر، آخر مرة سقيتِ فيها. يحلّل المساعد الوصف ويقترح أقرب سبب مع خطوات مرتبة — داخل المتصفح ودون إرسال أي بيانات.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap tool">
+      <form class="panel" id="dx-form">
+        <label for="dx-plant">نوع النبتة (اختياري)</label>
+        <select id="dx-plant">
+          <option value="">غير محدّد</option>
+<option value="زنبق السلام">زنبق السلام</option><option value="البوتس">البوتس</option><option value="الألوفيرا">الألوفيرا</option><option value="الصبار">الصبار</option><option value="الفيكس ليراتا">الفيكس ليراتا</option><option value="السنسيفيريا">السنسيفيريا</option><option value="الريحان">الريحان</option><option value="الدراسينا">الدراسينا</option>
+        </select>
+        <label for="dx-input">وصف الحالة</label>
+        <textarea id="dx-input" placeholder="مثال: أوراق زنبق السلام صارت صفراء من الأسفل، والتربة رطبة منذ أسبوع، والنبتة في غرفة قليلة الضوء."></textarea>
+        <div class="chips">
+          <button type="button" class="chip" data-text="أوراق صفراء من الأسفل والتربة رطبة دائماً">اصفرار وتربة رطبة</button>
+          <button type="button" class="chip" data-text="أطراف الأوراق بنية وجافة والتربة جافة">أطراف بنية جافة</button>
+          <button type="button" class="chip" data-text="ذبول مفاجئ رغم أنني أسقي بانتظام">ذبول مفاجئ</button>
+          <button type="button" class="chip" data-text="خيوط دقيقة ونقاط بيضاء أسفل الأوراق">خيوط ونقاط بيضاء</button>
+          <button type="button" class="chip" data-text="نمو ضعيف والأوراق باهتة والساق طويلة">نمو ضعيف وشحوب</button>
+        </div>
+        <button class="btn btn-primary" type="submit">تحليل الحالة</button>
+      </form>
+      <div class="result" id="dx-out" aria-live="polite">
+        <h3>النتيجة</h3>
+        <p class="note">اكتبي وصفاً ثم اضغطي «تحليل الحالة» لتظهر النتيجة هنا.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <div>
+        <h2>كيف يعمل التشخيص؟</h2>
+        <ul class="checklist">
+          <li>يقرأ المساعد الوصف ويستخرج العلامات المذكورة (اصفرار، جفاف، بقع، حشرات...).</li>
+          <li>يوازن بين العلامات لتحديد أقرب سبب محتمل، ويستبعد الأسباب البعيدة.</li>
+          <li>يرتّب الخطوات العملية من الأسرع أثراً إلى الأطول.</li>
+          <li>يضيف ملاحظة خاصة بالنبتة إن اختير نوعها.</li>
+        </ul>
+        <p style="color:var(--muted);font-size:15px">القواعد مكتوبة من أدلة العناية بالنباتات المنزلية، ويعمل التحليل في المتصفح بالكامل. النتيجة إرشادية وليست تشخيصاً زراعياً مؤكداً؛ إن استمر التدهور بعد أسبوعين فاستشيري مشتلًا موثوقاً.</p>
+      </div>
+      <div class="reveal"><img src="assets/img/p3.jpg" alt="صورة نبتة الألوفيرا" width="600" height="450"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>نَبْت</h4>
+      <p style="font-size:15px;margin:0">دليل عربي للعناية بالنباتات المنزلية، مع أدوات تشخيص وجدولة تعمل داخل المتصفح.</p>
+    </div>
+    <div>
+      <h4>الصفحات</h4>
+      <ul>
+        <li><a href="guide.html">دليل النباتات</a></li>
+        <li><a href="diagnose.html">التشخيص الذكي</a></li>
+        <li><a href="schedule.html">تقويم الري</a></li>
+        <li><a href="about.html">عن المشروع</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>إعداد</h4>
+      <p style="font-size:15px;margin:0 0 10px">المتدربة: <strong style="color:#fff">شهد صالح الغامدي</strong><br>المدربة: نوره جمهور<br>المشرفة: أمل كرات<br>مقرر التصميم الرقمي (251)</p>
+      <div class="college">
+        <img class="tvtc-badge" src="assets/img/tvtc-logo.svg" alt="شعار المؤسسة العامة للتدريب التقني والمهني">
+        <div>
+          <strong style="color:#fff">الكلية التقنية</strong>
+          <small>المؤسسة العامة للتدريب التقني والمهني</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© <span id="year">2026</span> نَبْت — جميع الحقوق محفوظة.</div>
+</footer>
+
+<button class="to-top" aria-label="العودة للأعلى">↑</button>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/diagnose.js"></script>
+</body>
+</html>

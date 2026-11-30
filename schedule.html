@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقويم الري | نَبْت</title>
+<meta name="description" content="حاسبة موعد ريّ النبات المنزلي بحسب النوع والموسم وحجم الأصيص، مع تنزيل المواعيد إلى التقويم.">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّي إلى المحتوى</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("nabt-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="شعار نبت" width="44" height="44">
+      <span class="brand-text"><strong>نَبْت</strong><small>مقرر التصميم الرقمي 251</small></span>
+    </a>
+    <span class="header-tvtc" title="الكلية التقنية — المؤسسة العامة للتدريب التقني والمهني">
+      <img src="assets/img/tvtc-logo.svg" alt="شعار المؤسسة العامة للتدريب التقني والمهني" width="123" height="30">
+    </span>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span><span class="sr-only">فتح القائمة</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="guide.html">دليل النباتات</a></li>
+        <li><a href="diagnose.html">التشخيص الذكي</a></li>
+        <li><a href="schedule.html" aria-current="page">تقويم الري</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="about.html">عن المشروع</a></li>
+      </ul>
+    </nav>
+    <button class="theme-btn" id="theme" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">☾</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding-block:clamp(34px,5vw,60px)">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span>›</span><span>تقويم الري</span></nav>
+      <span class="eyebrow">تقويم الري</span>
+      <h1>متى تسقين نبتتك؟</h1>
+      <p class="lead">اختاري النبتة والموسم وحجم الأصيص ومقدار الضوء، وستحصلين على موعد الريّ القادم وجدول أربعة أسابيع، مع زر ينزّل المواعيد إلى تقويم جوالك.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap tool">
+      <form class="panel" id="sc-form">
+        <label for="sc-plant">النبتة</label>
+        <select id="sc-plant">
+<option value="زنبق السلام">زنبق السلام</option><option value="البوتس">البوتس</option><option value="الألوفيرا">الألوفيرا</option><option value="الصبار">الصبار</option><option value="الفيكس ليراتا">الفيكس ليراتا</option><option value="السنسيفيريا">السنسيفيريا</option><option value="الريحان">الريحان</option><option value="الدراسينا">الدراسينا</option>
+        </select>
+        <label for="sc-season">الموسم</label>
+        <select id="sc-season"><option>صيف</option><option>شتاء</option><option>ربيع/خريف</option></select>
+        <label for="sc-pot">حجم الأصيص</label>
+        <select id="sc-pot"><option>صغير</option><option>متوسط</option><option>كبير</option></select>
+        <label for="sc-light">الضوء</label>
+        <select id="sc-light"><option>ساطع</option><option>متوسط</option><option>منخفض</option></select>
+        <button class="btn btn-primary" type="submit">احسبي الخطة</button>
+      </form>
+      <div class="sched" id="sc-out" aria-live="polite">
+        <h3>خطة الري المقترحة</h3>
+        <p style="color:var(--muted);margin:0">اختاري الخيارات ثم اضغطي «احسبي الخطة».</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="section-head"><h2>كيف تُحسب المدة؟</h2>
+      <p>تبدأ الحاسبة من معدّل ريّ أساسي لكل نبتة، ثم تعدّله بحسب الموسم وحجم الأصيص ومقدار الضوء: الصيف يقصّر المدة، والشتاء يطيلها، والأصيص الكبير يحتفظ بالماء أكثر.</p></div>
+      <div class="grid grid-3">
+        <div class="card reveal"><h3>لماذا الموسم؟</h3><p>النبتة تستهلك ماءً أكثر في الحرارة، وحاجتها تقل في البرد.</p></div>
+        <div class="card reveal"><h3>لماذا حجم الأصيص؟</h3><p>التربة الأكبر تحتفظ بالرطوبة مدة أطول، فالفاصل بين الريات يطول.</p></div>
+        <div class="card reveal"><h3>لماذا الضوء؟</h3><p>الضوء الساطع يسرّع النمو واستهلاك الماء، والضوء المنخفض يبطئهما.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>نَبْت</h4>
+      <p style="font-size:15px;margin:0">دليل عربي للعناية بالنباتات المنزلية، مع أدوات تشخيص وجدولة تعمل داخل المتصفح.</p>
+    </div>
+    <div>
+      <h4>الصفحات</h4>
+      <ul>
+        <li><a href="guide.html">دليل النباتات</a></li>
+        <li><a href="diagnose.html">التشخيص الذكي</a></li>
+        <li><a href="schedule.html">تقويم الري</a></li>
+        <li><a href="about.html">عن المشروع</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>إعداد</h4>
+      <p style="font-size:15px;margin:0 0 10px">المتدربة: <strong style="color:#fff">شهد صالح الغامدي</strong><br>المدربة: نوره جمهور<br>المشرفة: أمل كرات<br>مقرر التصميم الرقمي (251)</p>
+      <div class="college">
+        <img class="tvtc-badge" src="assets/img/tvtc-logo.svg" alt="شعار المؤسسة العامة للتدريب التقني والمهني">
+        <div>
+          <strong style="color:#fff">الكلية التقنية</strong>
+          <small>المؤسسة العامة للتدريب التقني والمهني</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© <span id="year">2026</span> نَبْت — جميع الحقوق محفوظة.</div>
+</footer>
+
+<button class="to-top" aria-label="العودة للأعلى">↑</button>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/schedule.js"></script>
+</body>
+</html>

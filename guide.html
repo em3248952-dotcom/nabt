@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل النباتات | نَبْت</title>
+<meta name="description" content="دليل ثماني نباتات منزلية: الضوء، الريّ، الرطوبة، وعلامات الخطر.">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّي إلى المحتوى</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("nabt-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="شعار نبت" width="44" height="44">
+      <span class="brand-text"><strong>نَبْت</strong><small>مقرر التصميم الرقمي 251</small></span>
+    </a>
+    <span class="header-tvtc" title="الكلية التقنية — المؤسسة العامة للتدريب التقني والمهني">
+      <img src="assets/img/tvtc-logo.svg" alt="شعار المؤسسة العامة للتدريب التقني والمهني" width="123" height="30">
+    </span>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span><span class="sr-only">فتح القائمة</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="guide.html" aria-current="page">دليل النباتات</a></li>
+        <li><a href="diagnose.html">التشخيص الذكي</a></li>
+        <li><a href="schedule.html">تقويم الري</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="about.html">عن المشروع</a></li>
+      </ul>
+    </nav>
+    <button class="theme-btn" id="theme" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">☾</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding-block:clamp(34px,5vw,60px)">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span>›</span><span>دليل النباتات</span></nav>
+      <span class="eyebrow">دليل النباتات</span>
+      <h1>ثماني نباتات تناسب بيتك</h1>
+      <p class="lead">اختاري النبتة بحسب الضوء المتاح في مكانها، لا بحسب شكلها فقط. اضغطي «تفاصيل العناية» لقراءة الريّ والملاحظات.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="q" type="search" placeholder="ابحثي باسم النبتة أو علامة…" aria-label="بحث"></div>
+      <p class="count" id="count"></p>
+      <div class="filters" role="group" aria-label="تصفية حسب الضوء">
+        <button class="filter active" data-filter="all" aria-pressed="true">الكل</button>
+        <button class="filter" data-filter="low" aria-pressed="false">ضوء منخفض</button>
+        <button class="filter" data-filter="med" aria-pressed="false">ضوء متوسط</button>
+        <button class="filter" data-filter="high" aria-pressed="false">ضوء ساطع</button>
+      </div>
+      <div class="plants">
+        <article class="plant reveal" data-light="med">
+          <div class="art"><img src="assets/img/p1.jpg" alt="صورة نبتة زنبق السلام" loading="lazy"></div>
+          <div class="body">
+            <h3>زنبق السلام</h3>
+            <p class="sci">Spathiphyllum wallisii</p>
+            <div class="meta"><span class="tag">ضوء متوسط</span><span class="tag">ريّ كل ٥–٧ أيام</span><span class="tag">رطوبة عالية</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">يخبرك بعطشه قبل أن يموت: يذبل قليلاً ثم ينتعش بعد الريّ. لا يحب الشمس المباشرة.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>ضوء ساطع غير مباشر أو متوسط، بعيداً عن الشمس المباشرة.</li><li>اسقِ عندما تجف الطبقة العليا من التربة، وقلّل الريّ في الشتاء.</li><li>امسحي الأوراق بقطعة قماش مبلّلة كل أسبوعين لتتنفس.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: أطراف بنية أو اصفرار مع رطوبة التربة</span></p>
+          </div>
+        </article>
+        <article class="plant reveal" data-light="low">
+          <div class="art"><img src="assets/img/p2.jpg" alt="صورة نبتة البوتس" loading="lazy"></div>
+          <div class="body">
+            <h3>البوتس</h3>
+            <p class="sci">Epipremnum aureum</p>
+            <div class="meta"><span class="tag">ضوء منخفض</span><span class="tag">ريّ كل ٧–١٠ أيام</span><span class="tag">رطوبة متوسطة</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">أسهل نبتة للمبتدئين، وتتحمل الإهمال وتعيش في الزوايا قليلة الضوء.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>يتحمل الضوء المنخفض، لكنه ينمو أسرع في الضوء غير المباشر.</li><li>اتركي التربة تجف بين الريات؛ التصريف أهم من موعد الريّ.</li><li>اقصي الأطراف الطويلة لتتشعّب النبتة.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: اصفرار الأوراق السفلية مع تربة رطبة</span></p>
+          </div>
+        </article>
+        <article class="plant reveal" data-light="high">
+          <div class="art"><img src="assets/img/p3.jpg" alt="صورة نبتة الألوفيرا" loading="lazy"></div>
+          <div class="body">
+            <h3>الألوفيرا</h3>
+            <p class="sci">Aloe vera</p>
+            <div class="meta"><span class="tag">ضوء ساطع</span><span class="tag">ريّ كل ١٤–٢١ يوماً</span><span class="tag">رطوبة منخفضة</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">تحتفظ بالماء داخل أوراقها، فأكثر ما يضرّها الريّ المتكرر.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>ضوء ساطع مع بعض الشمس المباشرة صباحاً.</li><li>اسقِ بعمق ثم اتركي التربة تجف تماماً.</li><li>استخدمي تربة صبار خفيفة التصريف.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: أوراق طرية أو قاعدة سوداء</span></p>
+          </div>
+        </article>
+        <article class="plant reveal" data-light="high">
+          <div class="art"><img src="assets/img/p4.jpg" alt="صورة نبتة الصبار" loading="lazy"></div>
+          <div class="body">
+            <h3>الصبار</h3>
+            <p class="sci">Echinopsis</p>
+            <div class="meta"><span class="tag">ضوء ساطع</span><span class="tag">ريّ كل ٢١–٣٠ يوماً</span><span class="tag">رطوبة منخفضة</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">نبتة تتحمل العطش ولا تتحمل التدليل. الريّ الزائد يقتلها أسرع من الجفاف.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>أشعة شمس مباشرة ٤–٦ ساعات يومياً.</li><li>في الشتاء قد يكفيه ريّ واحد كل شهر.</li><li>لا ترشّيه بالماء؛ الرطوبة العالية تسبب التعفن.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: قاعدة صفراء أو لينة</span></p>
+          </div>
+        </article>
+        <article class="plant reveal" data-light="high">
+          <div class="art"><img src="assets/img/p5.jpg" alt="صورة نبتة الفيكس ليراتا" loading="lazy"></div>
+          <div class="body">
+            <h3>الفيكس ليراتا</h3>
+            <p class="sci">Ficus lyrata</p>
+            <div class="meta"><span class="tag">ضوء ساطع</span><span class="tag">ريّ كل ٧–١٠ أيام</span><span class="tag">رطوبة متوسطة</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">أوراق كبيرة تلفت النظر، لكنه حساس لتغيير المكان وللتيارات الهوائية.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>ضوء ساطع غير مباشر قريب من نافذة.</li><li>أديري الأصيص ربع دورة كل أسبوعين لنمو متوازن.</li><li>تجنّبي نقله كثيراً؛ التساقط المفاجئ غالباً بسبب الانتقال.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: تساقط أوراق بعد تغيير المكان</span></p>
+          </div>
+        </article>
+        <article class="plant reveal" data-light="low">
+          <div class="art"><img src="assets/img/p6.jpg" alt="صورة نبتة السنسيفيريا" loading="lazy"></div>
+          <div class="body">
+            <h3>السنسيفيريا</h3>
+            <p class="sci">Dracaena trifasciata</p>
+            <div class="meta"><span class="tag">ضوء منخفض</span><span class="tag">ريّ كل ١٤–٢١ يوماً</span><span class="tag">رطوبة منخفضة</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">تعيش في أصعب الزوايا وأقلّها ضوءاً، وأكثر ما يضرّها الريّ المتكرر في تربة ثقيلة.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>تتحمل الضوء المنخفض والضوء الساطع معاً.</li><li>اسقِ حتى يخرج الماء ثم أفرغي الصحن.</li><li>التربة الرملية الخفيفة أفضل من الطينية.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: قاعدة طرية أو رائحة في التربة</span></p>
+          </div>
+        </article>
+        <article class="plant reveal" data-light="high">
+          <div class="art"><img src="assets/img/p7.jpg" alt="صورة نبتة الريحان" loading="lazy"></div>
+          <div class="body">
+            <h3>الريحان</h3>
+            <p class="sci">Ocimum basilicum</p>
+            <div class="meta"><span class="tag">ضوء ساطع</span><span class="tag">ريّ كل ٢–٣ أيام</span><span class="tag">رطوبة متوسطة</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">عطرية سريعة النمو تحتاج شمساً وريّاً منتظماً، وتذبل بسرعة إذا جفت التربة.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>شمس ٤–٦ ساعات يومياً.</li><li>اسقِ عند جفاف سطح التربة، لا تتركيها تجف تماماً.</li><li>اقصي الأوراق العلوية باستمرار ليبقى كثيفاً.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: ذبول سريع أو اصفرار</span></p>
+          </div>
+        </article>
+        <article class="plant reveal" data-light="med">
+          <div class="art"><img src="assets/img/p8.jpg" alt="صورة نبتة الدراسينا" loading="lazy"></div>
+          <div class="body">
+            <h3>الدراسينا</h3>
+            <p class="sci">Dracaena marginata</p>
+            <div class="meta"><span class="tag">ضوء متوسط</span><span class="tag">ريّ كل ١٠–١٤ يوماً</span><span class="tag">رطوبة متوسطة</span></div>
+            <p style="color:var(--muted);font-size:15px;margin:0 0 8px">ساق طويلة وأوراق رفيعة، تتحمل الجفاف وتتأثر بالأملاح في ماء الريّ.</p>
+            <details><summary>تفاصيل العناية</summary><ul><li>ضوء متوسط إلى ساطع غير مباشر.</li><li>اتركي نصف التربة يجف قبل الريّ التالي.</li><li>اغسلي التربة كل ثلاثة أشهر إذا كانت أطراف الأوراق تحترق.</li></ul></details>
+            <p style="margin:10px 0 0"><span class="tag warn">علامة خطر: أطراف بنية محترقة</span></p>
+          </div>
+        </article>
+      </div>
+      <p style="color:var(--muted);font-size:14px;margin-top:26px">هذه إرشادات عامة للعناية المنزلية، وتختلف بحسب حرارة المنزل ورطوبته ونوع التربة وحجم الأصيص.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>نَبْت</h4>
+      <p style="font-size:15px;margin:0">دليل عربي للعناية بالنباتات المنزلية، مع أدوات تشخيص وجدولة تعمل داخل المتصفح.</p>
+    </div>
+    <div>
+      <h4>الصفحات</h4>
+      <ul>
+        <li><a href="guide.html">دليل النباتات</a></li>
+        <li><a href="diagnose.html">التشخيص الذكي</a></li>
+        <li><a href="schedule.html">تقويم الري</a></li>
+        <li><a href="about.html">عن المشروع</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>إعداد</h4>
+      <p style="font-size:15px;margin:0 0 10px">المتدربة: <strong style="color:#fff">شهد صالح الغامدي</strong><br>المدربة: نوره جمهور<br>المشرفة: أمل كرات<br>مقرر التصميم الرقمي (251)</p>
+      <div class="college">
+        <img class="tvtc-badge" src="assets/img/tvtc-logo.svg" alt="شعار المؤسسة العامة للتدريب التقني والمهني">
+        <div>
+          <strong style="color:#fff">الكلية التقنية</strong>
+          <small>المؤسسة العامة للتدريب التقني والمهني</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© <span id="year">2026</span> نَبْت — جميع الحقوق محفوظة.</div>
+</footer>
+
+<button class="to-top" aria-label="العودة للأعلى">↑</button>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
